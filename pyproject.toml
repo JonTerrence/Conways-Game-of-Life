@@ -1,0 +1,11 @@
+name = "Conways Game of Life"
+version = 0.1.0
+description = "A clone of the popular simulation 'Conways Game of Life'"
+dependencies = [pygame]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
