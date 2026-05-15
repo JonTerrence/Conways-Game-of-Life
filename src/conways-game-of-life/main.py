@@ -7,8 +7,8 @@ BLACK = (0, 0, 0)
 GREY = (128, 128, 128)
 YELLOW = (255, 255, 0)
 
-WIDTH, HEIGHT = 800, 800
-TILE_SIZE = 20
+WIDTH, HEIGHT = 1000, 1000
+TILE_SIZE = 2
 GRID_WIDTH = WIDTH // TILE_SIZE
 GRID_HEIGHT = HEIGHT // TILE_SIZE
 FPS = 60
@@ -74,7 +74,7 @@ def main():
     running = True
     playing = False
     count = 0
-    update_freq = 120
+    update_freq = 5
 
     positions = set()
     while running:
@@ -114,7 +114,7 @@ def main():
                     count = 0
 
                 if event.key == pygame.K_g:
-                    positions = gen(random.randrange(2, 5) * GRID_WIDTH)
+                    positions = gen(random.randrange(64, 160) * GRID_WIDTH)
 
         screen.fill(GREY)
         draw_grid(positions)
